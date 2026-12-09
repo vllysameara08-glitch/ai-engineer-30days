@@ -10,6 +10,7 @@ Learn to build and deploy AI applications: Python, software engineering basics, 
 | Day | What I built | Files |
 |-----|--------------|-------|
 | 1 | Python basics, number guessing game, word counter, reading checker | notebooks/day01_python_basics.ipynb, notebooks/day01_reading_checker.ipynb, scripts/ |
+| 2 | Class report tool: scored many students at once, class average, flagged who needs support, saved results as CSV | notebooks/day02_class_report.ipynb |
 
 ## Folders
 - `notebooks/` : Colab notebooks, one per day or project
@@ -19,3 +20,5 @@ Learn to build and deploy AI applications: Python, software engineering basics, 
 - Python fundamentals
 - Git and GitHub
 - Text processing (the base of working with LLMs)
+- Lists and dictionaries
+- Reading and saving CSV data with pandas
